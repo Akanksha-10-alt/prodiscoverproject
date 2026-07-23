@@ -1,0 +1,9 @@
+NAME=Trojan
+
+DESCRIPTION=Steals passwords and login credentials.
+
+RULES
+password
+login
+hack
+trojan

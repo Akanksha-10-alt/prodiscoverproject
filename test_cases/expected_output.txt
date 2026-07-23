@@ -1,0 +1,36 @@
+==========================
+TEST CASE 1
+==========================
+
+Input:
+sample_files/clean.txt
+
+Output:
+
+No Malware Found.
+
+
+==========================
+TEST CASE 2
+==========================
+
+Input:
+sample_files/infected1.txt
+
+Output:
+
+Malware Detected!
+Name : Trojan
+
+
+==========================
+TEST CASE 3
+==========================
+
+Input:
+sample_files/infected2.txt
+
+Output:
+
+Malware Detected!
+Name : Virus

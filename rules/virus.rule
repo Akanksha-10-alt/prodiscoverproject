@@ -1,0 +1,9 @@
+NAME=Virus
+
+DESCRIPTION=Self replicating malware.
+
+RULES
+virus
+infect
+malicious
+payload

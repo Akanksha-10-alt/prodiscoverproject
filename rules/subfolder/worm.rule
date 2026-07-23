@@ -1,0 +1,9 @@
+NAME=Worm
+
+DESCRIPTION=Network spreading malware.
+
+RULES
+worm
+spread
+network
+replicate
